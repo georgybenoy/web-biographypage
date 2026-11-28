@@ -2,6 +2,8 @@
 
 A minimal, responsive personal biography website built with pure **HTML5** and **CSS3**—no JavaScript, frameworks, or external UI libraries. Designed with a dark charcoal theme, crisp white typography, and subtle blue accents.
 
+**Live Website:** [https://georgybenoy.github.io/web-biographypage/](https://georgybenoy.github.io/web-biographypage/)
+
 ## Sections Included
 
 1. **Hero** — Name, role (`Software Developer`), brief introduction, call-to-action buttons, and framed portrait.
